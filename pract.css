@@ -1,0 +1,43 @@
+.ya_ustal{
+    display: flex;
+    flex-direction: column;
+}
+img{
+    width: 500px;
+    height: 400px;
+}
+#moreinf{
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    background: #0b63F6;
+    box-shadow: 0 5px 0 #003CC5;
+    width: 500px;
+}
+#moreinf:hover{
+    background: #003cc5;
+    box-shadow: none;
+    position: relative;
+    top: 5px;
+}
+body{
+    display: flex;
+    height: 400px;
+    margin: 0 auto;
+    max-width: 700px;
+    margin-top: 200px;
+}
+#backward,#forward{
+    background: rgb(0,255,127);
+    box-shadow: 0 5px 15px 0 rgb(128, 0, 0);
+    transition: 0.5s;
+}
+#backward:hover,#forward:hover{
+    background: rgb(0,255,127);
+    transform:translate(0,-3px) ;
+    box-shadow: 0 20px 40px 0 rgb(128,0,0);
+}
+#info{
+    align-items: center;
+}
