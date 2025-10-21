@@ -7,13 +7,19 @@
     <link rel="stylesheet" href="pract.css">
 </head>
 <body>
-    <button id="backward">назад</button>
-    <div class="ya_ustal"> 
-        <img id="image" src="" alt="Current image">
-        <button id="moreinf">Information</button>
-        <div id="info"></div>
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p>Введите ссылку на изображения и назовите их:</p>
+            <input type="url" placeholder="https://">
+            <input type="text" placeholder="Имя:">
+            <input type="url" placeholder="https://">
+            <input type="text" placeholder="Имя:">
+            <input type="url" placeholder="https://">
+            <input type="text" placeholder="Имя:">
+            <button id="confirm_button">Добавить</button>
+        </div>
     </div>
-    <button id="forward">вперед</button>
-    <script src="pract.js"></script>
 </body>
+<script src="objslider3.js"></script>
 </html>
